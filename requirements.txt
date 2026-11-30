@@ -1,0 +1,6 @@
+qiskit>=2.6.0
+qiskit-ibm-runtime>=0.52.0
+qiskit-aer>=0.18.0
+python-dotenv>=1.2.0
+matplotlib>=3.11.0
+pylatexenc>=2.10
